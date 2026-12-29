@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Keep large FP32 weights on Hugging Face instead of GitHub
+*.safetensors
+EdgeIngredientAI_v2_Export/
